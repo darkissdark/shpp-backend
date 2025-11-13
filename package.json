@@ -1,0 +1,25 @@
+{
+  "name": "shpp-backend",
+  "version": "1.0.0",
+  "description": "Backend project with Express server, product management, and utilities",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node src/test.js",
+    "test-csv": "node src/test-csv.js",
+    "test-validator": "node src/test-validator.js"
+  },
+  "keywords": [
+    "express",
+    "nodejs",
+    "backend",
+    "e-commerce"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
